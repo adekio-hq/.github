@@ -35,10 +35,22 @@
 
 ## Install
 
+**Docker**
+
 ```sh
-curl -fsSL https://adekio.fr/docker.sh | sh             # Docker
-curl -fsSL https://adekio.fr/install.sh | sudo bash     # Linux
-irm https://adekio.fr/install.ps1 | iex                 # Windows Server (PowerShell)
+curl -fsSL https://adekio.fr/docker.sh | sh
+```
+
+**Linux**
+
+```sh
+curl -fsSL https://adekio.fr/install.sh | sudo bash
+```
+
+**Windows Server** (PowerShell)
+
+```powershell
+irm https://adekio.fr/install.ps1 | iex
 ```
 
 Then follow the [first steps](https://adekio.fr/en/docs/quick-start).
